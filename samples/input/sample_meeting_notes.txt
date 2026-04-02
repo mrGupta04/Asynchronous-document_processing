@@ -1,0 +1,10 @@
+Product Planning Meeting Notes
+Date: 2026-03-18
+
+Agenda:
+1. Q2 roadmap priorities
+2. Migration plan for document ingestion service
+3. Risks around processing latency
+
+Summary:
+The team agreed to phase rollout by customer tier and add stronger retry visibility for failed jobs.

@@ -1,0 +1,2 @@
+document_id,filename,content_type,file_size,title,category,summary,extracted_keywords,status,finalized_at
+9f902859-5184-470e-b4f2-ddf65f74e854,sample_invoice.txt,text/plain,153,Sample Invoice,text,"Invoice #INV-2026-001 for Acme Retail. Includes Widget A and Widget B with total amount 1250 USD and Net 15 payment terms.","invoice, customer, amount, payment, widget",ready_for_review,2026-04-01T11:10:45.233141+00:00

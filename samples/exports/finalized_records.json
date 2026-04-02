@@ -1,0 +1,21 @@
+[
+  {
+    "document_id": "9f902859-5184-470e-b4f2-ddf65f74e854",
+    "filename": "sample_invoice.txt",
+    "content_type": "text/plain",
+    "file_size": 153,
+    "title": "Sample Invoice",
+    "category": "text",
+    "summary": "Invoice #INV-2026-001 for Acme Retail. Includes Widget A and Widget B with total amount 1250 USD and Net 15 payment terms.",
+    "extracted_keywords": ["invoice", "customer", "amount", "payment", "widget"],
+    "status": "ready_for_review",
+    "finalized_at": "2026-04-01T11:10:45.233141+00:00",
+    "final_output": {
+      "title": "Sample Invoice",
+      "category": "text",
+      "summary": "Invoice #INV-2026-001 for Acme Retail. Includes Widget A and Widget B with total amount 1250 USD and Net 15 payment terms.",
+      "extracted_keywords": ["invoice", "customer", "amount", "payment", "widget"],
+      "status": "ready_for_review"
+    }
+  }
+]

@@ -1,0 +1,8 @@
+Invoice #INV-2026-001
+Customer: Acme Retail
+Date: 2026-03-10
+Items:
+- Widget A x10
+- Widget B x5
+Total Amount: 1250 USD
+Payment Terms: Net 15
